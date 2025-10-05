@@ -2,6 +2,7 @@
 
 Gate.io是全球领先的加密货币交易所，成立于2013年，拥有超过3900万用户，提供3500+种数字资产交易服务。平台支持现货交易、合约交易、理财产品等多元化服务，是首家承诺100%储备金的主流交易平台，储备金总量位列全球第四。
 
+<img width="2749" height="1407" alt="image" src="https://github.com/user-attachments/assets/feef9405-5d33-445c-8d0a-58e857221ee5" />
 
 ## Gate.io 介绍
 
